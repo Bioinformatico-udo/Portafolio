@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OG Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0ea5e9 100%);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  body::before {
+    content: ''; position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(56,189,248,.35), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(168,85,247,.28), transparent 45%);
+  }
+  .card {
+    position: relative; z-index: 1;
+    width: 100%; height: 100%;
+    padding: 70px 80px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .logo {
+    font-size: 42px; font-weight: 800; letter-spacing: -1px;
+  }
+  .logo .dot { color: #38bdf8; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(34,197,94,.18);
+    border: 1.5px solid rgba(34,197,94,.5);
+    color: #86efac;
+    padding: 10px 22px; border-radius: 999px;
+    font-size: 18px; font-weight: 600;
+  }
+  .badge .dot-live {
+    width: 12px; height: 12px; border-radius: 50%; background: #22c55e;
+  }
+  .middle h1 {
+    font-size: 72px; font-weight: 800; line-height: 1.05;
+    letter-spacing: -2px; margin-bottom: 18px;
+  }
+  .middle h2 {
+    font-size: 28px; font-weight: 600; color: #7dd3fc;
+    letter-spacing: -.5px;
+  }
+  .middle h2 .sep { opacity: .5; margin: 0 8px; }
+  .bottom {
+    display: flex; align-items: center; justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace; font-size: 20px;
+    color: rgba(255,255,255,.85);
+  }
+  .bottom .url { color: #38bdf8; font-weight: 600; }
+  .bottom .orcid { display: flex; align-items: center; gap: 10px; }
+  .bottom .orcid-icon {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: #A6CE39; color: #fff;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 16px; font-family: 'Inter', sans-serif;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <div class="logo">JM<span class="dot">.</span></div>
+      <div class="badge"><span class="dot-live"></span> Open to Remote</div>
+    </div>
+
+    <div class="middle">
+      <h1>José Gregorio<br>Morillo Rojas</h1>
+      <h2>Scientific Programmer <span class="sep">|</span> Computer Vision <span class="sep">|</span> Python &amp; R</h2>
+    </div>
+
+    <div class="bottom">
+      <span class="url">bioinformatico-udo.github.io</span>
+      <span class="orcid">
+        <span class="orcid-icon">iD</span>
+        0009-0004-3569-1240
+      </span>
+    </div>
+  </div>
+</body>
+</html>
