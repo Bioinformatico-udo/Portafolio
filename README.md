@@ -1,7 +1,7 @@
 # José Gregorio Morillo Rojas — Portfolio
 
-**Scientific Programmer · Computer Vision for Biological Imaging · Python & R**
-**Programador Científico · Visión por Computadora para Imágenes Biológicas · Python & R**
+**Scientific Programmer · Computer Vision for Biological Imaging · Python, R & C++**
+**Programador Científico · Visión por Computadora para Imágenes Biológicas · Python, R & C++**
 
 [![Website](https://img.shields.io/badge/Website-bioinformatico--udo.github.io-blue)](https://bioinformatico-udo.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Bioinformatico--udo-181717?logo=github)](https://github.com/Bioinformatico-udo)
@@ -14,9 +14,9 @@
 
 ## 👋 About me · Sobre mí
 
-**EN:** Scientist-programmer with a background in **marine biology** and **biochemistry**, specializing in applying **computer vision** and **Python/R** to biological image analysis. Built **two end-to-end automated recognition systems**: chromosome detection (BSc thesis in Computer Science) and microalgae quantification (MSc thesis). I translate complex scientific problems into reproducible, well-documented code.
+**EN:** Scientist-programmer with a background in **marine biology** and **biochemistry**, specializing in applying **computer vision** and **Python/R** to biological image analysis. Built **two end-to-end automated recognition systems**: chromosome detection (BSc thesis in Computer Science, C++ Builder + Hopfield neural networks) and microalgae quantification (MSc thesis, Python). I translate complex scientific problems into reproducible, well-documented code.
 
-**ES:** Científico-programador con formación en **biología marina** y **bioquímica**, especializado en aplicar **visión por computadora** y **Python/R** al análisis de imágenes biológicas. He construido **dos sistemas automatizados end-to-end**: detección de cromosomas (tesis de Licenciatura en Computación) y cuantificación de microalgas (tesis de Maestría). Traduzco problemas científicos complejos en código reproducible y bien documentado.
+**ES:** Científico-programador con formación en **biología marina** y **bioquímica**, especializado en aplicar **visión por computadora** y **Python/R** al análisis de imágenes biológicas. He construido **dos sistemas automatizados end-to-end**: detección de cromosomas (tesis de Licenciatura en Informática, C++ Builder + redes neuronales de Hopfield) y cuantificación de microalgas (tesis de Maestría, Python). Traduzco problemas científicos complejos en código reproducible y bien documentado.
 
 ---
 
@@ -25,24 +25,28 @@
 | Project / Proyecto | Description / Descripción | Stack | Links |
 |---|---|---|---|
 | **Microalgae Recognition & Quantification** · *Reconocimiento y Cuantificación de Microalgas* | CV pipeline to detect, classify and count microalgae in culture images. · *Pipeline CV para detectar, clasificar y contar microalgas en imágenes de cultivo.* | Python, OpenCV, scikit-image, NumPy | [Code](https://github.com/Bioinformatico-udo/microalgae-recognition) · [Thesis PDF](assets/theses/tesis_maestria_microalgas.pdf) |
-| **Chromosome Recognition System** · *Sistema de Reconocimiento de Cromosomas* | Image processing for chromosome detection and segmentation in microscopy. · *Procesamiento de imágenes para detección y segmentación de cromosomas en microscopía.* | Python, OpenCV, scikit-image | [Code](https://github.com/Bioinformatico-udo/chromosome-recognition) · [Thesis PDF](assets/theses/tesis_licenciatura_cromosomas.pdf) |
+| **SARC — Chromosome Recognition System** · *SARC — Sistema de Reconocimiento de Cromosomas* | Desktop system for chromosome detection, segmentation and ideogram construction. · *Sistema de escritorio para detección, segmentación y construcción de ideogramas.* | C++ Builder 6, PostgreSQL 7.3, Hopfield Neural Networks, XP | [Code](https://github.com/Bioinformatico-udo/chromosome-recognition) · [Thesis PDF](assets/theses/tesis_licenciatura_cromosomas.pdf) |
 
 ---
 
 ## 🛠️ Technical Skills · Habilidades Técnicas
 
-- **Programming / Programación:** Python (OpenCV, scikit-image, NumPy, Pandas), R
+- **Programming / Programación:** Python (OpenCV, scikit-image, NumPy, Pandas), R, C++ (Builder 6)
 - **Computer Vision / Visión por Computadora:** Segmentation, object detection, quantification, image preprocessing · *Segmentación, detección de objetos, cuantificación, preprocesamiento de imágenes*
+- **AI / ML:** Artificial Neural Networks (Hopfield, Backpropagation), pattern recognition · *Redes Neuronales Artificiales (Hopfield, Backpropagation), reconocimiento de patrones*
 - **Domain / Dominio:** Biological imaging (microscopy, chromosomes, microalgae), Biochemistry, Marine Biology · *Imágenes biológicas (microscopía, cromosomas, microalgas), Bioquímica, Biología Marina*
-- **Tools / Herramientas:** Git/GitHub, Jupyter, Linux, Conda
+- **Tools / Herramientas:** Git/GitHub, Jupyter, Linux, Conda, PostgreSQL
 
 ---
 
 ## 🎓 Education · Educación
 
 - **MSc in Marine Sciences (Marine Biology Mention)** · *MSc en Ciencias Marinas (Mención Biología Marina)* — Universidad de Oriente, 2024
-- **BSc in Computer Science** · *Licenciatura en Computación* — Universidad de Oriente, 2007
+  - Thesis: Automated Recognition and Quantification of Microalgae (Python)
+- **BSc in Computer Science (Licenciatura en Informática)** — Universidad de Oriente, Núcleo Nueva Esparta, 2007
+  - Thesis: SARC — Sistema Automatizado para el Reconocimiento de Cromosomas (C++ Builder 6, PostgreSQL 7.3, Hopfield Neural Networks)
 - **BSc in Marine Biology** · *Licenciatura en Biología Marina* — Universidad de Oriente, 2002
+  - Thesis: Dinámica del Fitoplancton de La Laguna de Las Marites
 
 ---
 
